@@ -1,0 +1,15 @@
+{
+  "name": "mfe-im-message",
+  "version": "0.0.0",
+  "private": true,
+  "description": "ms-im-message 客户端工程（网页端 / 移动端 / 桌面端）",
+  "scripts": {
+    "dev": "pnpm --filter @im/web dev",
+    "build": "pnpm --filter @im/core build && pnpm --filter @im/web build",
+    "build:core": "pnpm --filter @im/core build",
+    "typecheck": "pnpm -r typecheck"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.4"
+  }
+}
